@@ -2,7 +2,7 @@
   "name": "@pymite6941/ctf-flashcards",
   "version": "1.0.1",
   "description": "Offline-first active-recall cybersecurity training. Capture terminal commands, review with FSRS-spaced flashcards, quiz yourself, and solve CTF challenges — all offline, no server required.",
-  "author": "PyMite6941 <greshamd27@gmail.com>",
+  "author": "PyMite6941 <pymite6941@gmail.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
