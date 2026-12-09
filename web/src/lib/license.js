@@ -7,7 +7,7 @@ const KEY = "ctf_license";
 
 // Same worker + wallet as the GRID Store. Override via env for staging.
 export const WORKER_URL =
-  import.meta.env.VITE_LICENSE_API || "https://grid-store-worker.greshamd27.workers.dev";
+  import.meta.env.VITE_LICENSE_API || "https://grid-store-worker.pymite6941.workers.dev";
 export const WALLET_ADDRESS =
   import.meta.env.VITE_PAYMENT_WALLET || "0x8069408a17B77895cb7Cd0B0D804aB46f59Bc4c3";
 export const STORE_URL =

@@ -21,7 +21,7 @@ from typing import Optional
 FREE_DAILY_SOLVES = int(os.environ.get("CTF_FREE_DAILY_SOLVES", "3"))
 FREE_MONTHLY_AI_GENS = int(os.environ.get("CTF_FREE_MONTHLY_AI_GENS", "9"))
 GRID_STORE_WORKER = os.environ.get(
-    "GRID_STORE_WORKER_URL", "https://grid-store-worker.greshamd27.workers.dev"
+    "GRID_STORE_WORKER_URL", "https://grid-store-worker.pymite6941.workers.dev"
 )
 # Only this app's own tier unlocks CTF Pro (keeps it separate from the other
 # GRID Store products like Expense Tracker's pro/max).

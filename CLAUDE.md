@@ -29,7 +29,7 @@ Free tier = **3 puzzle solves/day** (`CTF_FREE_DAILY_SOLVES`) + **9 AI generatio
 ## Hosting — LIVE on Cloudflare (deployed 2026-07-20)
 
 - **Frontend:** Cloudflare Pages — https://ctf-flashcards.pages.dev (project `ctf-flashcards`). Build `web/` with `.env.production` (VITE_API_URL → the Worker). Redeploy: `wrangler pages deploy dist --project-name ctf-flashcards --branch main`.
-- **Backend:** Cloudflare **Worker + D1** — https://ctf-flashcards-api.greshamd27.workers.dev. Source in **`worker/`** — a full port of `backend/app` (SQLite→D1, py-fsrs→**ts-fsrs**). D1 db `ctf-flashcards` (`5d1eced8-…`). Redeploy: `cd worker && wrangler deploy`; schema `wrangler d1 execute ctf-flashcards --remote --file=schema.sql`; seed `POST /admin/seed`. The two backends (`worker/` and `backend/`) must stay behavior-identical.
+- **Backend:** Cloudflare **Worker + D1** — https://ctf-flashcards-api.pymite6941.workers.dev. Source in **`worker/`** — a full port of `backend/app` (SQLite→D1, py-fsrs→**ts-fsrs**). D1 db `ctf-flashcards` (`5d1eced8-…`). Redeploy: `cd worker && wrangler deploy`; schema `wrangler d1 execute ctf-flashcards --remote --file=schema.sql`; seed `POST /admin/seed`. The two backends (`worker/` and `backend/`) must stay behavior-identical.
 - **Payments:** `ctf_pro` tier is deployed to the live `grid-store-worker`. Client IP for metering comes from `CF-Connecting-IP`.
 
 `backend/` (FastAPI) is retained as the local-dev twin; production is the Worker.

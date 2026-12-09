@@ -5,7 +5,7 @@
 | Piece | URL / resource |
 |---|---|
 | **Frontend** (Cloudflare Pages) | https://ctf-flashcards.pages.dev |
-| **Backend API** (Worker + D1) | https://ctf-flashcards-api.greshamd27.workers.dev |
+| **Backend API** (Worker + D1) | https://ctf-flashcards-api.pymite6941.workers.dev |
 | **D1 database** | `ctf-flashcards` (`5d1eced8-d2a4-4cad-8f08-b505f8a47cf5`) |
 | **Payments / licenses** | your existing `grid-store-worker` (now has a `ctf_pro` tier) |
 
@@ -19,7 +19,7 @@ Billing runs entirely through GRID Store — no new payment infra. A Pro purchas
 Browser ──▶ ctf-flashcards.pages.dev            (Pages: React/Vite static)
                 │ VITE_API_URL
                 ▼
-        ctf-flashcards-api.greshamd27.workers.dev   (Worker: routes + FSRS via ts-fsrs)
+        ctf-flashcards-api.pymite6941.workers.dev   (Worker: routes + FSRS via ts-fsrs)
                 │            │
                 ▼            ▼ X-License / entitlement
              D1 (ctf-flashcards)   grid-store-worker /verify  ──▶ Supabase licenses
@@ -39,7 +39,7 @@ npm install
 npx wrangler d1 execute ctf-flashcards --remote --file=schema.sql
 npx wrangler deploy
 # one-time (or after a reset) seed of starter cards:
-curl -X POST https://ctf-flashcards-api.greshamd27.workers.dev/admin/seed
+curl -X POST https://ctf-flashcards-api.pymite6941.workers.dev/admin/seed
 ```
 Vars in `wrangler.toml`: `GRID_STORE_WORKER_URL`, `CTF_FREE_DAILY_SOLVES` (default 3).
 Optional secret to lock `/admin/seed`: `npx wrangler secret put ADMIN_KEY`.
